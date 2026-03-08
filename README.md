@@ -1,0 +1,1 @@
+# kagane-long-strip-downloader
